@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Lakshya Verma 👋
 
-<!--
-**lakshyaverma869-design/lakshyaverma869-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python & ML Developer | Data Science | Web Development
 
-Here are some ideas to get you started:
+I'm a student interested in building practical projects using Python, Machine Learning, Data Science and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Student interested in technology and software development.
+- 🐍 Learning Python and Machine Learning.
+- 🌐 Exploring HTML, CSS and JavaScript.
+- 📊 Interested in Data Science and Data Analytics.
+- 💡 Working on academic and real-world projects.
+
+## 🛠️ Technical Skills
+
+- Python
+- JavaScript
+- HTML
+- CSS
+- Machine Learning
+- Jupyter Notebook
+- Data Analysis
+
+## 📌 Featured Projects
+
+### 1. EV Charging Demand Forecasting
+Machine Learning-based EV charging demand forecasting using traffic and weather data.
+
+### 2. FFT Projects
+Frontend development projects using HTML, CSS and JavaScript.
+
+### 3. Python Capstone
+Python-based academic programming project.
+
+### 4. ADST Project
+Data science and analytics-related academic work.
+
+## 🎯 Current Goals
+
+- Improve my Python and Machine Learning skills.
+- Build practical web development projects.
+- Learn Data Science and advanced programming.
+- Create meaningful projects and document my work.
+
+## 🔗 Connect With Me
+
+- GitHub: https://github.com/lakshyaverma869-design
